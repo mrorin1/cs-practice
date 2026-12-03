@@ -31,7 +31,7 @@ def replace_rectangle(
     value: float,
 ) -> list[list[float]]:
     """Заменяет прямоугольный срез на value в независимой копии матрицы."""
-    result = np.array(matrix).copy()
+    result = np.array(matrix, dtype=float).copy()
     result[row_start:row_stop, column_start:column_stop] = value
     return result.tolist()
 
